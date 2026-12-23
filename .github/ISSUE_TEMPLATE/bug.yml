@@ -1,0 +1,52 @@
+name: Сообщить об ошибке
+description: Что случилось при установке, запуске игры или обновлении TankiMac?
+title: "[Ошибка] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Это публичная страница.** Не прикладывайте полные журналы, чеки или снимки экрана с личными данными. Уберите из текста почту, коды входа и имена аккаунтов.
+        С вопросами об оплате и доступе обратитесь [в личный чат](https://t.me/TheAkseon).
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Где возникла проблема?
+      options:
+        - Установка или первый запуск TankiMac
+        - Lesta Game Center
+        - Мир танков
+        - Мир кораблей
+        - Tanks Blitz
+        - Моды и МОСТ
+        - Обновление TankiMac
+        - Другое
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Модель Mac, чип и версия macOS
+      description: Посмотрите в меню  → «Об этом Mac». Серийный номер не нужен.
+      placeholder: MacBook Air M2, 16 ГБ, macOS 15.6
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Версия и сборка TankiMac
+      placeholder: 0.2.6, сборка 33
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как повторить ошибку?
+      description: Что вы открыли и на какие кнопки нажали? Повторяется ли проблема каждый раз?
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Что вы ожидали и что увидели?
+      description: Если появился код ошибки, укажите его. Секретные коды входа здесь не нужны.
+      placeholder: Ожидал увидеть каталог игр. Значок Лесты появился в Dock, но окно не открылось.
+    validations:
+      required: true

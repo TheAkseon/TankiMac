@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Вопросы и предложения
+    url: https://github.com/TheAkseon/TankiMac/discussions
+    about: Обсудите настройки Mac, моды или предложите улучшение.
+  - name: Помощь с оплатой и доступом
+    url: https://t.me/TheAkseon
+    about: Напишите в личный чат поддержки. Никому не передавайте пароль или одноразовый код.
+  - name: Инструкции TankiMac
+    url: https://tankimac.ru/guides/
+    about: Найдите инструкцию по установке, обновлению или запуску игры.
